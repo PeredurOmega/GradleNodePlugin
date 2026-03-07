@@ -2,11 +2,11 @@ plugins {
     `kotlin-dsl`
     `java-gradle-plugin`
     signing
-    id("com.gradle.plugin-publish") version "1.3.1"
-    kotlin("jvm") version "2.1.20"
+    id("com.gradle.plugin-publish") version "2.1.0"
+    kotlin("jvm") version "2.3.0"
 }
 
-version = "2.2.0"
+version = "2.3.0"
 group = "io.github.pereduromega"
 description = "Simple way to use node scripts (npm, yarn, pnpm) from gradle with scripts defined in package.json being auto-extracted as gradle tasks"
 
@@ -18,7 +18,7 @@ repositories {
 
 dependencies {
     implementation("org.zeroturnaround:zt-exec:1.12")
-    implementation("com.google.code.gson:gson:2.12.1")
+    implementation("com.google.code.gson:gson:2.13.2")
     implementation("nu.studer:gradle-credentials-plugin:3.0")
     implementation(gradleApi())
     implementation(kotlin("stdlib"))
@@ -82,6 +82,10 @@ publishing {
             }
         }
     }
+}
+
+kotlin {
+    jvmToolchain(11)
 }
 
 

@@ -1,5 +1,5 @@
 plugins {
-    id("io.github.pereduromega.node.plugin") version "2.2.0"
+    id("io.github.pereduromega.node.plugin") version "2.3.0"
 }
 
 repositories {

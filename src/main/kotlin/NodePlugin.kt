@@ -38,7 +38,7 @@ class NodePlugin : Plugin<Project> {
         extension.scriptsDependingOnNodeInstall.convention(hashSetOf())
         extension.installCommand.convention("install")
         extension.cleanTaskName.convention(BasePlugin.CLEAN_TASK_NAME)
-        extension.nodeVersion.convention("18.19.0")
+        extension.nodeVersion.convention("24.14.0")
         extension.nodePath.convention("")
         extension.verbose.convention(true)
         extension.downloadNode.convention(true)
