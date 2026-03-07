@@ -34,7 +34,7 @@ import jdk.tools.jlink.resources.plugins
 
 // Apply the plugin
 plugins {
-    id("io.github.pereduromega.node.plugin") version "2.2.0"
+    id("io.github.pereduromega.node.plugin") version "2.3.0"
 }
 
 // When downloadNode is set to true you must provide a repository to download node
@@ -99,7 +99,7 @@ tasks.register<NodeScriptTask>("gradleTaskName") {
 ```groovy
 // Apply the plugin
 plugins {
-    id 'io.github.pereduromega.node.plugin' version '2.2.1'
+    id 'io.github.pereduromega.node.plugin' version '2.3.0'
 }
 
 // When downloadNode is set to true you must provide a repository to download node
